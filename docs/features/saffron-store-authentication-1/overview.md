@@ -1,7 +1,7 @@
 # Saffron Store authentication
 
 - Feature id: 1
-- Stage: RFC
+- Stage: RACI
 - Risk: P1
 - Track: RFC
 
